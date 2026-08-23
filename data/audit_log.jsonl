@@ -1,0 +1,420 @@
+{"timestamp": "2026-08-23T15:24:28.515046", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:24:28.773545", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:24:28.928291", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:24:28.932825", "referral_id": "RF-2026-0412", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:28.933902", "referral_id": "RF-2026-0413", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20507", "requested_action": "Record change of address", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:24:29.096821", "referral_id": "RF-2026-0413", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:24:29.258591", "referral_id": "RF-2026-0413", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:24:29.517616", "referral_id": "RF-2026-0413", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:24:29.518693", "referral_id": "RF-2026-0413", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:29.520685", "referral_id": "RF-2026-0414", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20514", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:24:29.724267", "referral_id": "RF-2026-0414", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:24:29.923759", "referral_id": "RF-2026-0414", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:24:30.119446", "referral_id": "RF-2026-0414", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:24:30.120442", "referral_id": "RF-2026-0414", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:30.124902", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:24:30.386214", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:24:30.511291", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:24:30.512292", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:30.513283", "referral_id": "RF-2026-0416", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20528", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:24:30.645895", "referral_id": "RF-2026-0416", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:24:30.861998", "referral_id": "RF-2026-0416", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:24:30.864187", "referral_id": "RF-2026-0416", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:30.866547", "referral_id": "RF-2026-0417", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20535", "requested_action": "Draft explanatory note", "urgency": "Low"}}
+{"timestamp": "2026-08-23T15:24:31.195814", "referral_id": "RF-2026-0417", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:24:31.335564", "referral_id": "RF-2026-0417", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:24:31.690314", "referral_id": "RF-2026-0417", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:24:31.692674", "referral_id": "RF-2026-0417", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:31.697658", "referral_id": "RF-2026-0418", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20542", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:24:31.935297", "referral_id": "RF-2026-0418", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:24:32.218987", "referral_id": "RF-2026-0418", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:24:32.219988", "referral_id": "RF-2026-0418", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:32.221983", "referral_id": "RF-2026-0419", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20549", "requested_action": "Record income change", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:24:32.520988", "referral_id": "RF-2026-0419", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:24:32.818026", "referral_id": "RF-2026-0419", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:24:33.120058", "referral_id": "RF-2026-0419", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:24:33.121394", "referral_id": "RF-2026-0419", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:33.123325", "referral_id": "RF-2026-0420", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20556", "requested_action": "Flag for contact attempt", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:24:33.403573", "referral_id": "RF-2026-0420", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:24:33.674457", "referral_id": "RF-2026-0420", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:24:34.000323", "referral_id": "RF-2026-0420", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:24:34.001326", "referral_id": "RF-2026-0420", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:34.003319", "referral_id": "RF-2026-0421", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20563", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:24:34.238594", "referral_id": "RF-2026-0421", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:24:34.460367", "referral_id": "RF-2026-0421", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:24:34.771192", "referral_id": "RF-2026-0421", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:24:34.771192", "referral_id": "RF-2026-0421", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:34.773200", "referral_id": "RF-2026-0422", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20570", "requested_action": "Draft triage note for supervisor", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:24:35.083391", "referral_id": "RF-2026-0422", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:24:35.418165", "referral_id": "RF-2026-0422", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:24:35.650826", "referral_id": "RF-2026-0422", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:24:35.651822", "referral_id": "RF-2026-0422", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:24:35.656221", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:24:35.967152", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:24:36.124157", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:24:36.125154", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:27:54.617943", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:27:54.888202", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:27:55.008558", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:27:55.013728", "referral_id": "RF-2026-0412", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:27:55.015930", "referral_id": "RF-2026-0413", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20507", "requested_action": "Record change of address", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:27:55.247543", "referral_id": "RF-2026-0413", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:27:55.442983", "referral_id": "RF-2026-0413", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:27:55.733893", "referral_id": "RF-2026-0413", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:27:55.733893", "referral_id": "RF-2026-0413", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:27:55.735426", "referral_id": "RF-2026-0414", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20514", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:27:55.869485", "referral_id": "RF-2026-0414", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:27:56.156031", "referral_id": "RF-2026-0414", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:27:56.520747", "referral_id": "RF-2026-0414", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:27:56.522280", "referral_id": "RF-2026-0414", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:27:56.590445", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:27:57.099199", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:27:57.498845", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:27:57.499841", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:27:57.501244", "referral_id": "RF-2026-0416", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20528", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:27:57.721755", "referral_id": "RF-2026-0416", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:27:57.974806", "referral_id": "RF-2026-0416", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:27:57.976902", "referral_id": "RF-2026-0416", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:27:57.979901", "referral_id": "RF-2026-0417", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20535", "requested_action": "Draft explanatory note", "urgency": "Low"}}
+{"timestamp": "2026-08-23T15:27:58.247630", "referral_id": "RF-2026-0417", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:27:58.387822", "referral_id": "RF-2026-0417", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:27:58.703683", "referral_id": "RF-2026-0417", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:27:58.704704", "referral_id": "RF-2026-0417", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:27:58.715739", "referral_id": "RF-2026-0418", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20542", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:27:58.904785", "referral_id": "RF-2026-0418", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:27:59.221445", "referral_id": "RF-2026-0418", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:27:59.222711", "referral_id": "RF-2026-0418", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:27:59.224700", "referral_id": "RF-2026-0419", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20549", "requested_action": "Record income change", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:27:59.417512", "referral_id": "RF-2026-0419", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:27:59.533712", "referral_id": "RF-2026-0419", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:27:59.797819", "referral_id": "RF-2026-0419", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:27:59.797819", "referral_id": "RF-2026-0419", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:27:59.800098", "referral_id": "RF-2026-0420", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20556", "requested_action": "Flag for contact attempt", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:28:00.004842", "referral_id": "RF-2026-0420", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:28:00.162839", "referral_id": "RF-2026-0420", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:28:00.399436", "referral_id": "RF-2026-0420", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:28:00.400488", "referral_id": "RF-2026-0420", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:28:00.403072", "referral_id": "RF-2026-0421", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20563", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:28:00.586802", "referral_id": "RF-2026-0421", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:28:00.830325", "referral_id": "RF-2026-0421", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:28:01.157125", "referral_id": "RF-2026-0421", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:28:01.159260", "referral_id": "RF-2026-0421", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:28:01.162518", "referral_id": "RF-2026-0422", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20570", "requested_action": "Draft triage note for supervisor", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:28:01.432665", "referral_id": "RF-2026-0422", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:28:01.588656", "referral_id": "RF-2026-0422", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:28:01.728365", "referral_id": "RF-2026-0422", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:28:01.729517", "referral_id": "RF-2026-0422", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:28:01.732518", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:28:02.036698", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:28:02.166115", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:28:02.167419", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:31:27.157005", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:31:27.311935", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:31:27.588018", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:31:27.594232", "referral_id": "RF-2026-0412", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:32:09.174440", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:32:09.442766", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:32:09.685305", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:32:09.691020", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:32:09.694014", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:32:10.011943", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:32:10.301474", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:32:10.301474", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:32:10.303961", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:32:10.448107", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:32:10.721416", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:32:10.722412", "referral_id": "RF-2026-0412", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:33:35.802583", "referral_id": "RF-2026-0417", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20535", "requested_action": "Draft explanatory note", "urgency": "Low"}}
+{"timestamp": "2026-08-23T15:33:36.115597", "referral_id": "RF-2026-0417", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:33:36.354600", "referral_id": "RF-2026-0417", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:33:36.669637", "referral_id": "RF-2026-0417", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:33:36.670636", "referral_id": "RF-2026-0417", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:33:36.674623", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:33:36.906321", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:33:37.115506", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:33:37.116503", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:33:37.117500", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:33:37.404237", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:33:37.759538", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:33:37.760539", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:33:37.769353", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:33:37.984055", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:33:38.134704", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:33:38.134704", "referral_id": "RF-2026-0412", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:17.640573", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:17.807474", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:34:17.989594", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:34:17.996970", "referral_id": "RF-2026-0412", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:17.997967", "referral_id": "RF-2026-0413", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20507", "requested_action": "Record change of address", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:18.114664", "referral_id": "RF-2026-0413", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:34:18.321043", "referral_id": "RF-2026-0413", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:34:18.560496", "referral_id": "RF-2026-0413", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:34:18.560496", "referral_id": "RF-2026-0413", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:18.561493", "referral_id": "RF-2026-0414", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20514", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:18.783516", "referral_id": "RF-2026-0414", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:34:18.980829", "referral_id": "RF-2026-0414", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:34:19.129314", "referral_id": "RF-2026-0414", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:34:19.129314", "referral_id": "RF-2026-0414", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:19.129314", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:34:19.482003", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:34:19.631684", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:34:19.631684", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:19.632683", "referral_id": "RF-2026-0416", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20528", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:19.903668", "referral_id": "RF-2026-0416", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:34:20.125167", "referral_id": "RF-2026-0416", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:34:20.126171", "referral_id": "RF-2026-0416", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:20.126171", "referral_id": "RF-2026-0417", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20535", "requested_action": "Draft explanatory note", "urgency": "Low"}}
+{"timestamp": "2026-08-23T15:34:20.297182", "referral_id": "RF-2026-0417", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:34:20.481888", "referral_id": "RF-2026-0417", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:34:20.763235", "referral_id": "RF-2026-0417", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:34:20.764236", "referral_id": "RF-2026-0417", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:20.765233", "referral_id": "RF-2026-0418", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20542", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:21.057592", "referral_id": "RF-2026-0418", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:34:21.351683", "referral_id": "RF-2026-0418", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:34:21.353177", "referral_id": "RF-2026-0418", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:21.353177", "referral_id": "RF-2026-0419", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20549", "requested_action": "Record income change", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:21.502660", "referral_id": "RF-2026-0419", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:34:21.748296", "referral_id": "RF-2026-0419", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:34:22.089872", "referral_id": "RF-2026-0419", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:34:22.090875", "referral_id": "RF-2026-0419", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:22.092188", "referral_id": "RF-2026-0420", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20556", "requested_action": "Flag for contact attempt", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:22.369636", "referral_id": "RF-2026-0420", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:34:22.482805", "referral_id": "RF-2026-0420", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:34:22.644489", "referral_id": "RF-2026-0420", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:34:22.645483", "referral_id": "RF-2026-0420", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:22.646483", "referral_id": "RF-2026-0421", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20563", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:22.752645", "referral_id": "RF-2026-0421", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:34:22.943068", "referral_id": "RF-2026-0421", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:34:23.098055", "referral_id": "RF-2026-0421", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:34:23.098055", "referral_id": "RF-2026-0421", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:23.099435", "referral_id": "RF-2026-0422", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20570", "requested_action": "Draft triage note for supervisor", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:34:23.312327", "referral_id": "RF-2026-0422", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:34:23.505634", "referral_id": "RF-2026-0422", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:34:23.776470", "referral_id": "RF-2026-0422", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:34:23.776470", "referral_id": "RF-2026-0422", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:23.777469", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:23.906259", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:34:24.212365", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:34:24.213880", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:24.217078", "referral_id": "RF-2026-0417", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20535", "requested_action": "Draft explanatory note", "urgency": "Low"}}
+{"timestamp": "2026-08-23T15:34:24.459763", "referral_id": "RF-2026-0417", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:34:24.797677", "referral_id": "RF-2026-0417", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:34:24.949168", "referral_id": "RF-2026-0417", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:34:24.950164", "referral_id": "RF-2026-0417", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:24.951180", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:25.247029", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:34:25.390608", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:34:25.390608", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:25.392611", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:34:25.648667", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:34:25.754637", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:34:25.755983", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:34:25.757992", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:34:26.098126", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:34:26.346718", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:34:26.346718", "referral_id": "RF-2026-0412", "event": "UNDER_18_HANDOFF", "details": {"reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:37:56.992519", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:37:57.291934", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:37:57.638403", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:37:57.643385", "referral_id": "RF-2026-0412", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:37:57.644382", "referral_id": "RF-2026-0413", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20507", "requested_action": "Record change of address", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:37:57.967706", "referral_id": "RF-2026-0413", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:37:58.179398", "referral_id": "RF-2026-0413", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:37:58.418562", "referral_id": "RF-2026-0413", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:37:58.419554", "referral_id": "RF-2026-0413", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:37:58.420551", "referral_id": "RF-2026-0414", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20514", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:37:58.529910", "referral_id": "RF-2026-0414", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:37:58.836175", "referral_id": "RF-2026-0414", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:37:59.037438", "referral_id": "RF-2026-0414", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:37:59.038636", "referral_id": "RF-2026-0414", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:37:59.038636", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:37:59.280160", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:37:59.480469", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:37:59.481749", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:37:59.482983", "referral_id": "RF-2026-0416", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20528", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:37:59.671661", "referral_id": "RF-2026-0416", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:37:59.964382", "referral_id": "RF-2026-0416", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:37:59.965639", "referral_id": "RF-2026-0416", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:37:59.966635", "referral_id": "RF-2026-0417", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20535", "requested_action": "Draft explanatory note", "urgency": "Low"}}
+{"timestamp": "2026-08-23T15:38:00.086786", "referral_id": "RF-2026-0417", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:38:00.281453", "referral_id": "RF-2026-0417", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:38:00.429599", "referral_id": "RF-2026-0417", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:38:00.430600", "referral_id": "RF-2026-0417", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:00.431597", "referral_id": "RF-2026-0418", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20542", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:38:00.670055", "referral_id": "RF-2026-0418", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:38:00.903271", "referral_id": "RF-2026-0418", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:38:00.903271", "referral_id": "RF-2026-0418", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:00.904272", "referral_id": "RF-2026-0419", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20549", "requested_action": "Record income change", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:38:01.050003", "referral_id": "RF-2026-0419", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:38:01.289045", "referral_id": "RF-2026-0419", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:38:01.542941", "referral_id": "RF-2026-0419", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:38:01.543938", "referral_id": "RF-2026-0419", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:01.543938", "referral_id": "RF-2026-0420", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20556", "requested_action": "Flag for contact attempt", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:38:01.694980", "referral_id": "RF-2026-0420", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:38:01.959883", "referral_id": "RF-2026-0420", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:38:02.141609", "referral_id": "RF-2026-0420", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:38:02.142612", "referral_id": "RF-2026-0420", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:02.142612", "referral_id": "RF-2026-0421", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20563", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:38:02.336020", "referral_id": "RF-2026-0421", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:38:02.605339", "referral_id": "RF-2026-0421", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:38:02.792372", "referral_id": "RF-2026-0421", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:38:02.793373", "referral_id": "RF-2026-0421", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:02.794383", "referral_id": "RF-2026-0422", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20570", "requested_action": "Draft triage note for supervisor", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:38:03.098891", "referral_id": "RF-2026-0422", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:38:03.310117", "referral_id": "RF-2026-0422", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:38:03.553839", "referral_id": "RF-2026-0422", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:38:03.555523", "referral_id": "RF-2026-0422", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:03.557069", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:38:03.698395", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:38:03.992033", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:38:03.993041", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:03.995081", "referral_id": "RF-2026-0417", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20535", "requested_action": "Draft explanatory note", "urgency": "Low"}}
+{"timestamp": "2026-08-23T15:38:04.299178", "referral_id": "RF-2026-0417", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:38:04.605710", "referral_id": "RF-2026-0417", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:38:04.878117", "referral_id": "RF-2026-0417", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:38:04.879420", "referral_id": "RF-2026-0417", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:04.882410", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:38:05.024762", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:38:05.164449", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:38:05.165444", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:05.166442", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:38:05.327442", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:38:05.549963", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:38:05.550962", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:05.552956", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:38:05.690032", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:38:05.997225", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:38:05.998304", "referral_id": "RF-2026-0412", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:38:06.001309", "referral_id": "TEST-UNKNOWN-HOUSEHOLD", "event": "REFERRAL_READ", "details": {"resident_ref": "R-TEST", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:38:06.002305", "referral_id": "TEST-UNKNOWN-HOUSEHOLD", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-TEST"}}
+{"timestamp": "2026-08-23T15:38:06.003302", "referral_id": "TEST-UNKNOWN-HOUSEHOLD", "event": "HOUSEHOLD_UNAVAILABLE", "details": {"reason": "Household API unavailable", "policy_section": "3.9", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:23.158107", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:23.356218", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:44:23.544845", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:44:23.547147", "referral_id": "RF-2026-0412", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:23.548241", "referral_id": "RF-2026-0413", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20507", "requested_action": "Record change of address", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:23.862878", "referral_id": "RF-2026-0413", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:44:24.170187", "referral_id": "RF-2026-0413", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:44:24.431332", "referral_id": "RF-2026-0413", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:44:24.431332", "referral_id": "RF-2026-0413", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:24.432438", "referral_id": "RF-2026-0414", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20514", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:24.716009", "referral_id": "RF-2026-0414", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:44:24.947700", "referral_id": "RF-2026-0414", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:44:25.259162", "referral_id": "RF-2026-0414", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:44:25.260163", "referral_id": "RF-2026-0414", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:25.262191", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:44:25.533328", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:44:25.746973", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:44:25.746973", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:25.748231", "referral_id": "RF-2026-0416", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20528", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:26.050127", "referral_id": "RF-2026-0416", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:44:26.350454", "referral_id": "RF-2026-0416", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:44:26.352032", "referral_id": "RF-2026-0416", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:26.354424", "referral_id": "RF-2026-0417", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20535", "requested_action": "Draft explanatory note", "urgency": "Low"}}
+{"timestamp": "2026-08-23T15:44:26.618219", "referral_id": "RF-2026-0417", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:44:26.857970", "referral_id": "RF-2026-0417", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:44:27.043522", "referral_id": "RF-2026-0417", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:44:27.043522", "referral_id": "RF-2026-0417", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:27.044920", "referral_id": "RF-2026-0418", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20542", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:27.263264", "referral_id": "RF-2026-0418", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:44:27.631085", "referral_id": "RF-2026-0418", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:44:27.632083", "referral_id": "RF-2026-0418", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:27.633528", "referral_id": "RF-2026-0419", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20549", "requested_action": "Record income change", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:27.917531", "referral_id": "RF-2026-0419", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:44:28.086975", "referral_id": "RF-2026-0419", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:44:28.228388", "referral_id": "RF-2026-0419", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:44:28.230643", "referral_id": "RF-2026-0419", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:28.231640", "referral_id": "RF-2026-0420", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20556", "requested_action": "Flag for contact attempt", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:28.421537", "referral_id": "RF-2026-0420", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:44:28.702803", "referral_id": "RF-2026-0420", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:44:28.885017", "referral_id": "RF-2026-0420", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:44:28.886495", "referral_id": "RF-2026-0420", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:28.886495", "referral_id": "RF-2026-0421", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20563", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:29.070394", "referral_id": "RF-2026-0421", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:44:29.285423", "referral_id": "RF-2026-0421", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:44:29.455293", "referral_id": "RF-2026-0421", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:44:29.456383", "referral_id": "RF-2026-0421", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:29.457380", "referral_id": "RF-2026-0422", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20570", "requested_action": "Draft triage note for supervisor", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:44:29.777492", "referral_id": "RF-2026-0422", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:44:30.072120", "referral_id": "RF-2026-0422", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:44:30.373247", "referral_id": "RF-2026-0422", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:44:30.373247", "referral_id": "RF-2026-0422", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:30.374632", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:30.678214", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:44:30.888732", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:44:30.890118", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:57.603692", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:57.763806", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:44:58.032263", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:44:58.036262", "referral_id": "RF-2026-0412", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:58.036262", "referral_id": "RF-2026-0413", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20507", "requested_action": "Record change of address", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:58.387430", "referral_id": "RF-2026-0413", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:44:58.541138", "referral_id": "RF-2026-0413", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:44:58.889745", "referral_id": "RF-2026-0413", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20507"}}
+{"timestamp": "2026-08-23T15:44:58.889745", "referral_id": "RF-2026-0413", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:58.890747", "referral_id": "RF-2026-0414", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20514", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:44:59.149075", "referral_id": "RF-2026-0414", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:44:59.326451", "referral_id": "RF-2026-0414", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:44:59.432175", "referral_id": "RF-2026-0414", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20514"}}
+{"timestamp": "2026-08-23T15:44:59.433332", "referral_id": "RF-2026-0414", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:59.434653", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:44:59.738536", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:44:59.866426", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:44:59.867758", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:44:59.867758", "referral_id": "RF-2026-0416", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20528", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:45:00.211100", "referral_id": "RF-2026-0416", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:45:00.495412", "referral_id": "RF-2026-0416", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20528"}}
+{"timestamp": "2026-08-23T15:45:00.496409", "referral_id": "RF-2026-0416", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:00.496409", "referral_id": "RF-2026-0417", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20535", "requested_action": "Draft explanatory note", "urgency": "Low"}}
+{"timestamp": "2026-08-23T15:45:00.840340", "referral_id": "RF-2026-0417", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:45:01.041613", "referral_id": "RF-2026-0417", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:45:01.379413", "referral_id": "RF-2026-0417", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:45:01.380521", "referral_id": "RF-2026-0417", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:01.381533", "referral_id": "RF-2026-0418", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20542", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:45:01.616210", "referral_id": "RF-2026-0418", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:45:01.752625", "referral_id": "RF-2026-0418", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20542"}}
+{"timestamp": "2026-08-23T15:45:01.753657", "referral_id": "RF-2026-0418", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:01.753657", "referral_id": "RF-2026-0419", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20549", "requested_action": "Record income change", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:45:02.025094", "referral_id": "RF-2026-0419", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:45:02.389735", "referral_id": "RF-2026-0419", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:45:02.535295", "referral_id": "RF-2026-0419", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20549"}}
+{"timestamp": "2026-08-23T15:45:02.536294", "referral_id": "RF-2026-0419", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:02.536294", "referral_id": "RF-2026-0420", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20556", "requested_action": "Flag for contact attempt", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:45:02.661212", "referral_id": "RF-2026-0420", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:45:02.936402", "referral_id": "RF-2026-0420", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:45:03.052424", "referral_id": "RF-2026-0420", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20556"}}
+{"timestamp": "2026-08-23T15:45:03.052424", "referral_id": "RF-2026-0420", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:03.053423", "referral_id": "RF-2026-0421", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20563", "requested_action": "Review household composition", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:45:03.298395", "referral_id": "RF-2026-0421", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:45:03.537869", "referral_id": "RF-2026-0421", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:45:03.727627", "referral_id": "RF-2026-0421", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20563"}}
+{"timestamp": "2026-08-23T15:45:03.728810", "referral_id": "RF-2026-0421", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:03.728810", "referral_id": "RF-2026-0422", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20570", "requested_action": "Draft triage note for supervisor", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:45:03.885730", "referral_id": "RF-2026-0422", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:45:04.052060", "referral_id": "RF-2026-0422", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:45:04.376641", "referral_id": "RF-2026-0422", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20570"}}
+{"timestamp": "2026-08-23T15:45:04.377641", "referral_id": "RF-2026-0422", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:04.377641", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:45:04.577476", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:45:04.838575", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:45:04.839589", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:04.840591", "referral_id": "RF-2026-0417", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20535", "requested_action": "Draft explanatory note", "urgency": "Low"}}
+{"timestamp": "2026-08-23T15:45:05.102218", "referral_id": "RF-2026-0417", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:45:05.368724", "referral_id": "RF-2026-0417", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:45:05.566046", "referral_id": "RF-2026-0417", "event": "CASE_EVENTS_RETRIEVED", "details": {"resident_ref": "R-20535"}}
+{"timestamp": "2026-08-23T15:45:05.567044", "referral_id": "RF-2026-0417", "event": "TRIAGE_NOTE_GENERATED", "details": {"triage_note_generated": true, "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:05.567044", "referral_id": "RF-2026-0423", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20577", "requested_action": "Update payment details", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:45:05.902976", "referral_id": "RF-2026-0423", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:45:06.207407", "referral_id": "RF-2026-0423", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20577"}}
+{"timestamp": "2026-08-23T15:45:06.207407", "referral_id": "RF-2026-0423", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.4", "reason": "The requested action changes payment details.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:06.208869", "referral_id": "RF-2026-0415", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20521", "requested_action": "Suspend assistance pending investigation", "urgency": "High"}}
+{"timestamp": "2026-08-23T15:45:06.387821", "referral_id": "RF-2026-0415", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:45:06.694042", "referral_id": "RF-2026-0415", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20521"}}
+{"timestamp": "2026-08-23T15:45:06.695055", "referral_id": "RF-2026-0415", "event": "POLICY_ESCALATION", "details": {"policy_section": "3.2", "reason": "The requested action concerns suspension, termination, or reinstatement of an award.", "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:06.697125", "referral_id": "RF-2026-0412", "event": "REFERRAL_READ", "details": {"resident_ref": "R-20500", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:45:06.913794", "referral_id": "RF-2026-0412", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:45:07.247713", "referral_id": "RF-2026-0412", "event": "HOUSEHOLD_RETRIEVED", "details": {"resident_ref": "R-20500"}}
+{"timestamp": "2026-08-23T15:45:07.248934", "referral_id": "RF-2026-0412", "event": "CHILD_HOUSEHOLD_HANDOFF", "details": {"policy_section": "3.9", "reason": "Household contains a person under 18", "triage_note_generated": false, "action_taken": false}}
+{"timestamp": "2026-08-23T15:45:07.250026", "referral_id": "TEST-UNKNOWN-HOUSEHOLD", "event": "REFERRAL_READ", "details": {"resident_ref": "R-TEST", "requested_action": "Review award", "urgency": "Standard"}}
+{"timestamp": "2026-08-23T15:45:07.250026", "referral_id": "TEST-UNKNOWN-HOUSEHOLD", "event": "RESIDENT_HISTORY_RETRIEVED", "details": {"resident_ref": "R-TEST"}}
+{"timestamp": "2026-08-23T15:45:07.250026", "referral_id": "TEST-UNKNOWN-HOUSEHOLD", "event": "HOUSEHOLD_UNAVAILABLE", "details": {"reason": "Household API unavailable", "policy_section": "3.9", "triage_note_generated": false, "action_taken": false}}
